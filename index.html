@@ -11,6 +11,7 @@
   <header>
     <h1>Misiones Creativas</h1>
     <p>Un disparador nuevo cada viernes para tu sketchbook.</p>
+    <button id="btn-generar" onclick="pedirMision()">✨ Generar misión ahora</button>
   </header>
 
   <main id="contenedor-mision">
@@ -18,6 +19,46 @@
   </main>
 
   <script>
+        async function pedirMision() {
+      const boton = document.getElementById('btn-generar');
+      
+      // Le pedimos al usuario el token (solo por esta vez)
+      const token = prompt("Pegá tu token de GitHub (empieza con ghp_):");
+      if (!token) return; 
+      
+      boton.innerText = "Generando... (esto tarda un minuto) ⏳";
+      boton.disabled = true;
+
+      try {
+        // Acá le decimos a GitHub: "Ejecutá el robot ahora"
+        const respuesta = await fetch('https://api.github.com/repos/mbelendasilva/misiones-ia/actions/workflows/mision-semanal.yml/dispatches', {
+          method: 'POST',
+          headers: {
+            'Authorization': `Bearer ${token}`,
+            'Accept': 'application/vnd.github.v3+json',
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({ ref: 'main' })
+        });
+
+        if (!respuesta.ok) {
+          throw new Error('Error de GitHub. Fijate que el token tenga el permiso "workflow".');
+        }
+
+        // Esperamos 40 segundos para que el robot haga su magia
+        setTimeout(() => {
+          alert("¡Misión generada! La página se va a recargar.");
+          window.location.reload();
+        }, 40000);
+
+      } catch (error) {
+        alert("❌ " + error.message);
+        boton.innerText = "✨ Generar misión ahora";
+        boton.disabled = false;
+      }
+    }
+
+    // --- LÓGICA DE CARGA DE LA PÁGINA ---
     async function cargarMision() {
       try {
         // Busca el archivo JSON
