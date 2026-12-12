@@ -30,5 +30,21 @@
     "despedida": "Que el papel absorba tus descubrimientos. ¡Hasta la próxima misión!",
     "numero": 2,
     "fecha": "2026-12-12T18:22:43.527Z"
+  },
+  {
+    "saludo": "¡Viernes de misión creativa, equipazo! Prepará el espacio de trabajo que hoy rompemos la hoja.",
+    "titulo": "Misión 014 — Cartografía de lo Invisible y Topografía Táctil",
+    "disciplinas": "ILUSTRACIÓN ABSTRACTA · TEXTURAS · DISEÑO DE PATRONES",
+    "objetivo": "Traducir sonidos cotidianos o texturas ciegas en un mapa topográfico abstracto sobre el papel, explorando cómo los datos sensoriales no visuales se convierten en diseño gráfico.",
+    "materiales": "Lápiz negro blando (6B), un marcador indeleble fino, acuarelas o tintas diluidas, y objetos con textura superficial (monedas, cartón corrugado, suelas de zapatos).",
+    "consigna": "Paso 1: Cierra los ojos y apoya la punta del lápiz en el centro de la hoja. Durante 60 segundos, dibuja una línea continua guiándote únicamente por los sonidos ambientales que escuches, sin levantar el lápiz. Paso 2: Coloca los objetos texturados debajo de las páginas de tu sketchbook o usa una hoja suelta y pasa el lápiz de costado (frattage) para revelar tramas ocultas. Paso 3: Con el marcador fino, conecta las líneas del Paso 1 con las texturas del Paso 2 utilizando líneas concéntricas que imiten las curvas de nivel de un mapa topográfico. Paso 4: Aplica una aguada muy diluida de acuarela en sectores específicos para indicar 'profundidades' o 'cuerpos de agua' en tu mapa.",
+    "restriccion": "Prohibido usar formas geométricas perfectas (círculos con compás, reglas) y no puedes levantar el instrumento de dibujo más de dos veces durante todo el trazado de curvas de nivel.",
+    "integracion": "Pega la hoja resultante usando washi tape en la esquina superior izquierda, permitiendo levantarla como un mapa plegable dentro de una doble página de tu sketchbook.",
+    "version_breve": "Dedica 15 minutos solo al Paso 1 y Paso 3, usando una hoja de borrador y pegándola rápidamente en el cuaderno.",
+    "ampliacion": "Crea una leyenda cartográfica al margen de la página inventando símbolos y nombres geográficos para las 'regiones' y 'accidentes geográficos' que inventaste en tu mapa.",
+    "ejemplo_persona": "Una persona la hizo así: Sofía decidió mapear los sonidos de la cocina a la hora del desayuno. En el Paso 1, el zumbido de la tostadora y el agua cayendo se convirtieron en una línea temblorosa en el centro de su hoja A5. En el Paso 2, frotó una hoja contra la textura de un rallador de queso colocado debajo. En el Paso 3, usó un microfibra negro para rodear ambas marcas, creando anillos concéntricos apretados donde el sonido era fuerte y líneas muy separadas en el silencio. Al final, pintó la zona central con una acuarela ocre simulando un desierto acústico.",
+    "despedida": "Que tengas un fin de semana lleno de hallazgos visuales. ¡A crear!",
+    "numero": 3,
+    "fecha": "2026-12-12T18:39:14.508Z"
   }
 ]
