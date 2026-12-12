@@ -14,5 +14,21 @@
     "despedida": "Que las tijeras te guíen y el papel cruja. ¡Hasta la próxima misión!",
     "numero": 1,
     "fecha": "2026-12-12T19:02:53.872Z"
+  },
+  {
+    "saludo": "¡Viernes de misión creativa, artista! Es hora de apagar las pantallas, preparar la mesa de trabajo y ensuciarse las manos con un nuevo desafío para tu sketchbook.",
+    "titulo": "Misión 02 — Arqueología Urbana y Polimerografía de Bolsillo",
+    "disciplinas": "FOTOGRAFÍA · GRABADO · COMPOSICIÓN ABSTRACTA",
+    "objetivo": "Explorar las texturas invisibles de la ciudad mediante frottages directos y transferencias, transformando el desgaste urbano en una composición gráfica de alto contraste.",
+    "materiales": "Carbonilla o lápiz blando (6B), papel bond o de calco delgado, cinta de papel, objetos planos hallados en la calle (monedas, hojas secas, tapas de metal, rejillas de ventilación) y pegamento en barra.",
+    "consigna": "Paso 1: Salé a la calle con tu sketchbook y buscá superficies con texturas en relieve (adoquines, tapas de servicios, paredes rugosas). Paso 2: Apoyá el papel delgado sobre la superficie elegida y frotá con la carbonilla o el lápiz de forma lateral hasta revelar el patrón exacto. Repetí este proceso al menos cinco veces en diferentes lugares. Paso 3: Recortá fragmentos de estos frottages buscando formas geométricas y líneas de tensión. Paso 4: Componé una nueva textura superpuesta en tu hoja de sketchbook, jugando con el ritmo y la saturación visual.",
+    "restriccion": "No podés usar tijeras para recortar los papeles; todos los bordes deben ser rasgados exclusivamente con los dedos.",
+    "integracion": "Pega los fragmentos rasgados formando un díptico que funcione como una solapa desplegable, permitiendo levantar la hoja para ver una pequeña anotación oculta debajo.",
+    "version_breve": "Salí a la puerta de tu casa, hacé un único frottage rápido de la vereda con un lápiz común y pegalo directamente en el centro de la página.",
+    "ampliacion": "Cociná un sello casero con papa o goma Eva usando un patrón geométrico inspirado en el frottage y estampalo encima de tus texturas usando tinta acrílica negra.",
+    "ejemplo_persona": "Una alumna llamada Lucía la hizo así: Salió a caminar por su barrio a las 8 de la mañana. Encontró una alcantarilla de hierro, una pared con revoque picado y una hoja de plátano seca. Hizo los frottages usando grafito sobre papel de calco. Al llegar a su estudio, rasgó los bordes con los dedos para no generar líneas rectas. Creó una composición en el sketchbook donde los patrones parecían encajar como un rompecabezas arquitectónico, y debajo de la solapa escribió la coordenada geográfica exacta del lugar donde recolectó las texturas.",
+    "despedida": "Que tengas un fin de semana lleno de hallazgos inesperados. ¡Nos vemos en la próxima misión!",
+    "numero": 2,
+    "fecha": "2026-12-12T19:05:06.457Z"
   }
 ]
