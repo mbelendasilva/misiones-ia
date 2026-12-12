@@ -46,5 +46,21 @@
     "despedida": "Que cada puntada y cada trazo acerquen tu mundo interior un poco más al papel. ¡A crear!",
     "numero": 3,
     "fecha": "2026-12-12T19:28:31.598Z"
+  },
+  {
+    "saludo": "¡Viernes de misión creativa, amigxs del papel y el caos ordenado! Preparados para ensuciarse las manos y desafiar el formato habitual del sketchbook.",
+    "titulo": "Misión 04 — Arquitectura de Papel y Cincelado Negativo",
+    "disciplinas": "ESCULTURA EN PAPEL · ARQUITECTURA · ILUMINACIÓN Y SOMBRA",
+    "objetivo": "Explorar el volumen y la profundidad mediante la sustracción de materia en múltiples capas de papel, generando un bajorrelieve interactivo que juegue con la luz ambiente.",
+    "materiales": "Cutter de precisión (exacto), regla metálica, base de corte, 4 hojas de papel de gramaje medio (120g a 200g) en tonos monocromos (blancos, grises o kraft), pegamento en barra o cinta bifaz de espuma, y una linterna o fuente de luz direccional.",
+    "consigna": "Paso 1: Apila y corta las 4 hojas al mismo tamaño exacto que la página de tu sketchbook. Paso 2: En la primera hoja (la tapa superior), dibuja una retícula geométrica abstracta basada en líneas rectas y diagonales, sin curvas. Paso 3: Usando el cutter, recorta y retira el 40% de las formas geométricas para dejar espacios vacíos (ventanas). Paso 4: En la segunda hoja, repite algunas formas de la primera pero desplaza los recortes 5 milímetros hacia la derecha. Paso 5: En la tercera hoja, haz cortes lineales verticales que no crucen todo el papel, permitiendo doblar pequeñas lengüetas hacia adelante o hacia atrás. Paso 6: Deja la cuarta hoja totalmente intacta como fondo base.",
+    "restriccion": "Prohibido usar lápiz para trazar antes de cortar; todo el diseño estructural debe resolverse directamente con el cutter sobre la marcha.",
+    "integracion": "Pega la cuarta hoja (la base) directamente sobre la página de tu sketchbook usando cinta bifaz en los bordes. Luego, intercala pequeños trozos de cinta de espuma (foam tape) de 2mm entre la hoja 1, 2 y 3 para separarlas físicamente y lograr un efecto 3D real al pasar las páginas.",
+    "version_breve": "Versión exprés (15-20 min): Usa solo 2 hojas. Recorta una ventana geométrica simple en la primera y dóblala hacia afuera en ángulo de 45 grados, revelando un color contrastante en la hoja de fondo.",
+    "ampliacion": "Ampliación opcional: Integra un hilo de luces LED miniatura a pila entre las capas de papel para que el relieve funcione como una caja de luz tridimensional al abrir el cuaderno en la oscuridad.",
+    "ejemplo_persona": "Una persona la hizo así: Lucía (diseñadora industrial) eligió cartulina gris perla. Decidió no usar regla para las diagonales y cortó ranuras muy finas. Al superponer las capas con separadores de cartón corrugado, logró que, al inclinar el sketchbook bajo la luz de su velador, las sombras se proyectaran como edificios brutalistas en miniatura. En la última capa, pegó un papel vegetal translúcido que difuminaba la luz desde atrás.",
+    "despedida": "Que cada corte sea una decisión y cada sombra un nuevo territorio. ¡A crear!",
+    "numero": 4,
+    "fecha": "2026-12-12T19:32:43.731Z"
   }
 ]
