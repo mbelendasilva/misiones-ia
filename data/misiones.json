@@ -30,5 +30,21 @@
     "despedida": "Que el desorden de hoy sea la brújula de tu próxima gran idea. ¡A crear!",
     "numero": 2,
     "fecha": "2026-12-12T18:51:01.492Z"
+  },
+  {
+    "saludo": "¡Viernes de misión creativa, equipazo! Es momento de afilar la mirada y ensuciarse las manos con un nuevo experimento para el sketchbook.",
+    "titulo": "Misión 03 — Anatomía del Ritmo Visual y Patrones Domésticos",
+    "disciplinas": "PATRÓN TEXTIL · IMPRESIÓN ARTESANAL · ARTE GENERATIVO ANALÓGICO",
+    "objetivo": "Explorar la repetición y el ritmo visual extrayendo patrones ocultos en objetos cotidianos, transformando el desorden visual en una estructura geométrica rítmica.",
+    "materiales": "Un objeto cotidiano con textura o patrón repetitivo (un rallador de queso, una rejilla, una hoja seca), tinta acrílica o témpera, un rodillo pequeño o esponja, y papeles de desecho.",
+    "consigna": "Paso 1: Selecciona un objeto plano pero texturado de tu casa. Paso 2: Aplica una capa delgada y uniforme de pintura sobre la superficie del objeto usando el rodillo o la esponja. Paso 3: Realiza una impresión (monocopia) presionando firmemente el objeto contra un papel. Paso 4: Sin volver a cargar pintura, repite la impresión desplazando el objeto 2 milímetros hacia la derecha para generar un efecto de desfasaje (glitch analógico). Paso 5: Repite el proceso hasta llenar una hoja A5, creando una trama continua.",
+    "restriccion": "No puedes usar pinceles. Toda la aplicación de color debe hacerse exclusivamente mediante presión directa o rodillo.",
+    "integracion": "Dobla la hoja resultante por la mitad como un díptico y cósela directamente al lomo del sketchbook con hilo de algodón usando una puntada simple de cuadernillo.",
+    "version_breve": "Haz una sola impresión repetida tres veces en línea recta usando la tinta que tengas a mano en una esquina de la página del sketchbook, tomando solo 15 minutos.",
+    "ampliacion": "Corta la trama impresa en tiras de 1 cm y entreteje las tiras como un damero para formar un nuevo patrón híbrido en el centro de la página.",
+    "ejemplo_persona": "Una persona la hizo así: Lucía eligió un trozo de red plástica de cebollas. Paso 1: Puso la red sobre la mesa. Paso 2: Cargó el rodillo con acrílico negro y pasó sobre la red. Paso 3: Estampó sobre papel bond amarillo. Paso 4: Desplazó la red ligeramente hacia abajo y volvió a estampar, creando una interferencia visual vibrante. Paso 5: Recortó el resultado en forma de cuadrado perfecto y lo pegó en su sketchbook, anotando al margen el tiempo que tardó.",
+    "despedida": "Que el ritmo y el caos domaben las páginas de tu cuaderno este fin de semana. ¡A crear!",
+    "numero": 3,
+    "fecha": "2026-12-12T18:54:57.471Z"
   }
 ]
