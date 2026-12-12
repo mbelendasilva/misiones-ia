@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Sketchbook — Misiones Creativas</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Misiones Creativas</h1>
+    <p>Un disparador nuevo cada viernes para tu sketchbook.</p>
+  </header>
+
+  <main id="contenedor-mision">
+    <p class="cargando">Cargando la misión de esta semana...</p>
+  </main>
+
+  <script>
+    async function cargarMision() {
+      try {
+        // Busca el archivo JSON
+        const respuesta = await fetch('data/misiones.json');
+        const misiones = await respuesta.json();
+        
+        // Agarra la última misión de la lista
+        const mision = misiones[misiones.length - 1];
+        
+        // Arma la página con los datos
+        document.getElementById('contenedor-mision').innerHTML = `
+          <article class="mision-card">
+            <p class="saludo">${mision.saludo}</p>
+            
+            <h2 class="titulo">${mision.titulo}</h2>
+            <p class="disciplinas">${mision.disciplinas}</p>
+            
+            <section class="bloque">
+              <h3>🎯 Objetivo</h3>
+              <p>${mision.objetivo}</p>
+            </section>
+
+            <section class="bloque">
+              <h3>🧰 Materiales</h3>
+              <p>${mision.materiales}</p>
+            </section>
+
+            <section class="bloque">
+              <h3>📝 Consigna</h3>
+              <p style="white-space: pre-line;">${mision.consigna}</p>
+            </section>
+
+            <section class="bloque restriccion">
+              <h3>⚠️ Restricción creativa</h3>
+              <p>${mision.restriccion}</p>
+            </section>
+
+            <section class="bloque">
+              <h3>📖 Integración al Sketchbook</h3>
+              <p>${mision.integracion}</p>
+            </section>
+
+            <div class="grid-extras">
+              <section class="bloque">
+                <h3>⚡ Versión breve</h3>
+                <p>${mision.version_breve}</p>
+              </section>
+              <section class="bloque">
+                <h3>🔍 Ampliación</h3>
+                <p>${mision.ampliacion}</p>
+              </section>
+            </div>
+
+            <section class="bloque ejemplo">
+              <h3>👤 Una persona la hizo así</h3>
+              <p>${mision.ejemplo_persona}</p>
+            </section>
+
+            <p class="despedida">${mision.despedida}</p>
+            <p class="fecha">Generada el: ${new Date(mision.fecha).toLocaleDateString('es-AR')}</p>
+          </article>
+        `;
+      } catch (error) {
+        document.getElementById('contenedor-mision').innerHTML = `
+          <p class="error">Error al cargar la misión. Asegurate de estar usando Live Server.</p>
+        `;
+      }
+    }
+
+    cargarMision();
+  </script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: #f4f1ea; /* Color papel */
+  color: #1a1a1a;
+  line-height: 1.6;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 3rem;
+  border-bottom: 2px dashed #1a1a1a;
+  padding-bottom: 1rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+}
+
+header p {
+  color: #666;
+}
+
+.mision-card {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 8px;
+  box-shadow: 4px 4px 0px #1a1a1a; /* Sombra estilo brutalista */
+  border: 2px solid #1a1a1a;
+}
+
+.saludo {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.titulo {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.disciplinas {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #888;
+  margin-bottom: 2rem;
+}
+
+.bloque {
+  margin-bottom: 2rem;
+}
+
+.bloque h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.3rem;
+}
+
+.restriccion {
+  background-color: #fff3cd; /* Amarillo suave */
+  padding: 1.5rem;
+  border-left: 4px solid #ffc107;
+  border-radius: 4px;
+}
+
+.ejemplo {
+  background-color: #e2e3e5;
+  padding: 1.5rem;
+  border-radius: 4px;
+}
+
+.grid-extras {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.despedida {
+  font-weight: 700;
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.fecha {
+  text-align: right;
+  font-size: 0.8rem;
+  color: #999;
+  margin-top: 1rem;
+}
+
+@media (max-width: 600px) {
+  .grid-extras {
+    grid-template-columns: 1fr;
+  }
+  .mision-card {
+    padding: 1.5rem;
+  }
+}
