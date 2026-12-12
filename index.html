@@ -45,11 +45,27 @@
           throw new Error('Error de GitHub. Fijate que el token tenga el permiso "workflow".');
         }
 
-        // Esperamos 40 segundos para que el robot haga su magia
-        setTimeout(() => {
-          alert("¡Misión generada! La página se va a recargar.");
-          window.location.reload();
-        }, 40000);
+                // --- NUEVO SISTEMA DE CHEQUEO ---
+        // Buscamos cuántas misiones hay ahora mismo
+        const respuestaActual = await fetch('data/misiones.json');
+        const misionesActuales = await respuestaActual.json();
+        const cantidadActual = misionesActuales.length;
+
+        const verificar = setInterval(async () => {
+          try {
+            const resp = await fetch('data/misiones.json');
+            const data = await resp.json();
+            
+            // Si hay más misiones que antes, ¡el robot terminó!
+            if (data.length > cantidadActual) {
+              clearInterval(verificar);
+              alert("¡Misión generada con éxito!");
+              window.location.reload();
+            }
+          } catch (e) {
+            console.log("Esperando a que GitHub termine...");
+          }
+        }, 3000); // Revisa cada 3 segundos
 
       } catch (error) {
         alert("❌ " + error.message);
