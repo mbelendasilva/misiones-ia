@@ -20,59 +20,47 @@
 
   <script>
         async function pedirMision() {
-      const boton = document.getElementById('btn-generar');
-      
-      // Le pedimos al usuario el token (solo por esta vez)
-      const token = prompt("Pegá tu token de GitHub (empieza con ghp_):");
-      if (!token) return; 
-      
-      boton.innerText = "Generando... (esto tarda un minuto) ⏳";
-      boton.disabled = true;
+  const boton = document.getElementById('btn-generar');
+  
+  boton.innerText = "Generando... (esto tarda un minuto) ⏳";
+  boton.disabled = true;
 
-      try {
-        // Acá le decimos a GitHub: "Ejecutá el robot ahora"
-        const respuesta = await fetch('https://api.github.com/repos/mbelendasilva/misiones-ia/actions/workflows/mision-semanal.yml/dispatches', {
-          method: 'POST',
-          headers: {
-            'Authorization': `Bearer ${token}`,
-            'Accept': 'application/vnd.github.v3+json',
-            'Content-Type': 'application/json'
-          },
-          body: JSON.stringify({ ref: 'main' })
-        });
+  try {
+    // LLAMAMOS A NETLIFY (sin pedir token)
+    const respuesta = await fetch('/.netlify/functions/generar', {
+      method: 'POST'
+    });
 
-        if (!respuesta.ok) {
-          throw new Error('Error de GitHub. Fijate que el token tenga el permiso "workflow".');
-        }
-
-                // --- NUEVO SISTEMA DE CHEQUEO ---
-        // Buscamos cuántas misiones hay ahora mismo
-        const respuestaActual = await fetch('data/misiones.json');
-        const misionesActuales = await respuestaActual.json();
-        const cantidadActual = misionesActuales.length;
-
-        const verificar = setInterval(async () => {
-          try {
-            const resp = await fetch('data/misiones.json');
-            const data = await resp.json();
-            
-            // Si hay más misiones que antes, ¡el robot terminó!
-            if (data.length > cantidadActual) {
-              clearInterval(verificar);
-              alert("¡Misión generada con éxito!");
-              window.location.reload();
-            }
-          } catch (e) {
-            console.log("Esperando a que GitHub termine...");
-          }
-        }, 3000); // Revisa cada 3 segundos
-
-      } catch (error) {
-        alert("❌ " + error.message);
-        boton.innerText = "✨ Generar misión ahora";
-        boton.disabled = false;
-      }
+    if (!respuesta.ok) {
+      const errorData = await respuesta.json();
+      throw new Error(errorData.error || 'Error al contactar a Netlify');
     }
+
+    // SISTEMA DE CHEQUEO (espera a que aparezca la misión nueva)
+    const respuestaActual = await fetch('data/misiones.json');
+    const misionesActuales = await respuestaActual.json();
+    const cantidadActual = misionesActuales.length;
+
+    const verificar = setInterval(async () => {
+      try {
+        const resp = await fetch('data/misiones.json');
+        const data = await resp.json();
+        if (data.length > cantidadActual) {
+          clearInterval(verificar);
+          alert("¡Misión generada con éxito!");
+          window.location.reload();
+        }
+      } catch (e) {
+        console.log("Esperando a que GitHub termine...");
+      }
+    }, 3000);
+
+  } catch (error) {
+    alert("❌ " + error.message);
+    boton.innerText = "✨ Generar misión ahora";
+    boton.disabled = false;
+  }
+}
 
     // --- LÓGICA DE CARGA DE LA PÁGINA ---
     async function cargarMision() {
