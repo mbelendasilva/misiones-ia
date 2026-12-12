@@ -9,8 +9,22 @@ if (!API_KEY) {
   process.exit(1);
 }
 
-// 2. Armar el prompt
+// 1.5. Leer historial para no repetir
+const dataPathHistorial = './data/misiones.json';
+let historialTexto = "No hay misiones previas.";
+if (fs.existsSync(dataPathHistorial)) {
+  const misionesPrevias = JSON.parse(fs.readFileSync(dataPathHistorial, 'utf-8'));
+  // Agarra las últimas 3 misiones y anota su título y disciplinas
+  historialTexto = misionesPrevias.slice(-3).map(m => 
+    `- ${m.titulo} (Disciplinas: ${m.disciplinas})`
+  ).join('\n');
+} // <--- ACÁ CIERRA EL IF
+
+// ACÁ EMPIEZA EL PROMPT (Ojo con las comillas invertidas `)
 const prompt = `Diseña la misión creativa semanal para mi sketchbook físico. 
+
+Historial de misiones recientes (¡Evitá repetir estos temas y estructuras!):
+${historialTexto}
 
 Sigue estas reglas estrictas:
 1. Arranca con un saludo copado de "Viernes de misión creativa".
