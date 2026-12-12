@@ -98,7 +98,15 @@ if (fs.existsSync(dataPath)) {
   misiones = JSON.parse(fs.readFileSync(dataPath, 'utf-8'));
 }
 
-mision.numero = misiones.length + 1;
+// Calculamos el número real (01, 02, 03...)
+const numeroReal = misiones.length + 1;
+const numeroFormateado = numeroReal.toString().padStart(2, '0'); // Esto le agrega el 0 adelante
+
+// Pisamos el número que inventó la IA con el nuestro
+mision.numero = numeroReal;
+
+// Y reemplazamos el número en el título por el nuestro
+mision.titulo = mision.titulo.replace(/Misión \d+/, `Misión ${numeroFormateado}`);
 mision.fecha = new Date().toISOString();
 misiones.push(mision);
 
