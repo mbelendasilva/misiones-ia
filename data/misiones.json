@@ -78,5 +78,21 @@
     "despedida": "Que el papel hable por vos este fin de semana. ¡A crear!",
     "numero": 5,
     "fecha": "2026-12-12T19:37:55.524Z"
+  },
+  {
+    "saludo": "¡Viernes de misión creativa, artista! Es hora de despejar la mesa, abrir la mente y manchar las manos con un nuevo desafío para tu sketchbook.",
+    "titulo": "Misión 06 — Óptica Doméstica y Paisajes de Cocina",
+    "disciplinas": "FOTOGRAFÍA MACRO · COLLAGE ANALÓGICO · DISEÑO DE PATRONES",
+    "objetivo": "Explorar la abstracción visual transformando objetos cotidianos y alimentos comunes en paisajes geológicos y arquitectónicos a través del juego de escala y encuadre analógico.",
+    "materiales": "Cámara de celular o cámara compacta, 3 objetos de cocina (ej: granos de café, una cebolla cortada, esponja metálica), tijeras, pegamento en barra, papel vegetal o calcar, y una hoja en blanco para el sketchbook.",
+    "consigna": "Paso 1: Coloca uno de los objetos sobre una superficie con buena luz natural lateral para generar sombras marcadas. Paso 2: Toma al menos 5 fotografías en modo macro o muy cerca, enfocando texturas, grietas o repeticiones (como las capas de la cebolla o los huecos de la esponja). Paso 3: Revela o imprime en tamaño pequeño (tipo carnet o 4x4 cm) tres de esas fotos, o recórtalas de una revista si no tienes impresión a mano. Paso 4: Sobre el papel vegetal, dibuja líneas de contorno imitando curvas de nivel topográficas inspiradas en las texturas de tus fotos. Paso 5: Intercala y pega los recortes fotográficos debajo y sobre el papel vegetal, creando un collage que mezcle la foto real con el dibujo técnico.",
+    "restriccion": "No puedes usar objetos que no pertenezcan originalmente a la cocina y está prohibido usar el color rojo en ninguna de sus tonalidades.",
+    "integracion": "Pega la hoja de papel vegetal con el collage resultante usando una encuadernación tipo pestaña en uno de los márgenes de tu sketchbook, permitiendo que al levantar la hoja se vea la página de fondo.",
+    "version_breve": "Versión 15 min: Toma una sola foto macro con el celular de la textura del café molido, imprímela pequeña y pégala directo en la página dibujando a su alrededor líneas topográficas con lapicera negra.",
+    "ampliacion": "Ampliación opcional: Crea un pliego desplegable de cuatro cuerpos (tipo acordeón) donde cada sección represente una 'capa geológica' diferente de un mismo alimento analizado desde el exterior hasta su núcleo.",
+    "ejemplo_persona": "Una persona la hizo así: Mateo eligió una esponja metálica usada y un ajos cortado. Tomó fotos cenitales jugando con las sombras duras de la ventana. Imprimió las fotos en blanco y negro de 3x3 cm. En su sketchbook, pegó las fotos formando una línea diagonal y, usando una pluma estilográfica, conectó cada foto con trazos de líneas paralelas muy juntas, simulando un mapa topográfico de curvas de nivel que convirtió la esponja en la cordillera de un planeta desconocido.",
+    "despedida": "Que tengas un fin de semana lleno de hallazgos visuales. ¡Nos vemos en la próxima misión!",
+    "numero": 6,
+    "fecha": "2026-12-12T23:21:55.500Z"
   }
 ]
